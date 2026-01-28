@@ -5,9 +5,9 @@
   --clr-ft: hsl(0, 0%, 42%);
   --clr-main: hsl(0, 0%, 7%);
   --clr-active: hsl(47, 88%, 63%);
-  --fs-small: 0.725rem;
-  --fs--medium: 0.8rem;
-  --fs--big: 1.125rem;
+  --fs-small: 0.8em;
+  --fs--medium: 1em;
+  --fs--big: 1.125em;
   --fw-semibold: 500;
   --fw-bold: 800;
   --bd-radius: 13px;
