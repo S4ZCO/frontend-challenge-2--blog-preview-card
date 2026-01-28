@@ -1,0 +1,101 @@
+:root {
+  --wd-card: 20.5rem;
+  --clr-bg: hsl(47, 88%, 63%);
+  --clr-cd: hsl(0, 0%, 100%);
+  --clr-ft: hsl(0, 0%, 42%);
+  --clr-main: hsl(0, 0%, 7%);
+  --clr-active: hsl(47, 88%, 63%);
+  --fs-small: 0.725rem;
+  --fs--medium: 0.8rem;
+  --fs--big: 1.125rem;
+  --fw-semibold: 500;
+  --fw-bold: 800;
+  --bd-radius: 13px;
+}
+
+body {
+  background-color: var(--clr-bg);
+  display: grid;
+  place-items: center;
+  padding-top: 90px;
+  padding-inline: 20px;
+
+  /* font styles */
+  font-size: var(--fs--medium);
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.bd-radius {
+  border-radius: var(--bd-radius);
+}
+
+.flex-group {
+  display: flex;
+  column-gap: 10px;
+}
+
+.card {
+  max-width: var(--wd-card);
+  background-color: var(--clr-cd);
+  color: var(--clr-main);
+  margin-block-end: 20px;
+  padding: 20px;
+  outline: 0.1rem solid;
+  box-shadow: 8px 8px;
+}
+
+.card__content-container {
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 10px;
+}
+
+.card__image {
+  margin-bottom: 20px;
+}
+
+.card__tag {
+  background-color: var(--clr-bg);
+  padding-block: 5px;
+  padding-inline: 15px;
+  border-radius: 8px;
+  font-size: var(--fs-small);
+  font-weight: var(--fw-semibold);
+}
+
+.card__date {
+  font-size: var(--fs-small);
+}
+
+.card__title {
+  font-size: var(--fs--big);
+  font-weight: var(--fw-bold);
+}
+
+.card__title:hover {
+  cursor: pointer;
+  color: var(--clr-active);
+}
+
+.card__content {
+  color: var(--clr-ft);
+  font-weight: var(--fw-semibold);
+}
+
+.card__creator-container {
+  height: 2rem;
+  align-items: center;
+  align-items: stretch;
+}
+
+.card__creator-image {
+  height: auto;
+  object-fit: cover;
+}
+
+.card__creator {
+  font-weight: var(--fw-bold);
+  align-self: center;
+}
