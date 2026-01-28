@@ -1,5 +1,6 @@
 :root {
-  --wd-card: 20.5rem;
+  --wd-card: 21.5rem;
+  --flex-gap: 0.8em;
   --clr-bg: hsl(47, 88%, 63%);
   --clr-cd: hsl(0, 0%, 100%);
   --clr-ft: hsl(0, 0%, 42%);
@@ -49,11 +50,12 @@ body {
 .card__content-container {
   flex-direction: column;
   align-items: flex-start;
-  row-gap: 10px;
+  row-gap: var(--flex-gap);
 }
 
 .card__image {
   margin-bottom: 20px;
+  width: 100%;
 }
 
 .card__tag {
