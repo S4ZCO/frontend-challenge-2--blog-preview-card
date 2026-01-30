@@ -1,5 +1,5 @@
 :root {
-  --wd-card: 21.5rem;
+  --wd-card: 23rem;
   --flex-gap: 0.8em;
   --clr-bg: hsl(47, 88%, 63%);
   --clr-cd: hsl(0, 0%, 100%);
@@ -7,7 +7,7 @@
   --clr-main: hsl(0, 0%, 7%);
   --clr-active: hsl(47, 88%, 63%);
   --fs-small: 0.8em;
-  --fs--medium: 1em;
+  --fs--medium: 1.1em;
   --fs--big: 1.125em;
   --fw-semibold: 500;
   --fw-bold: 800;
